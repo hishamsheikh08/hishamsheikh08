@@ -19,7 +19,7 @@ Strong interest in:
 
 ---
 
-## 🛠️ Tech Arsenal
+## Tech Arsenal
 
 ###  Languages
 <p>
